@@ -1,5 +1,3 @@
-# 生命周期
-
 - onCreate ：视图的创建
 - onAttach ：视图被添加到视图树
 - onPreShow ：视图绘制前
