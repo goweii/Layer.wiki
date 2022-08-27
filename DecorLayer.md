@@ -1,0 +1,1 @@
+DecorLayer 继承自 FrameLayer ，但是他的父容器是更加特殊的 FrameLayout ，是 Activity 的根布局 DecorView 。
