@@ -1,0 +1,1 @@
+FrameLayer 是一个限定只能被添加到 FrameLayout 中的浮层。在 FrameLayer 中定义了层级，数字越大层级越高，显示在越上层。
